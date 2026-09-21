@@ -1,7 +1,7 @@
 ---
 layout: post
 category: watched
-thumbnail: "/assets/images/obsession.jpg"
+thumbnail: "/assets/images/obsession.webp"
 genre: Horror movie
 external-link: https://www.imdb.com/title/tt37287335/
 rating: 7/10
