@@ -7,6 +7,6 @@ external-link: https://youtube.com/playlist?list=OLAK5uy_kbXk6tEkvAYlk01osHONyec
 ---
 Alvaro Diaz - Adios Felicilandia
 8/10
-Solid show but man does the Celine not work well for live shows.
+Fun show although he showed very late. 
 
 ["External"](https://youtube.com/playlist?list=OLAK5uy_kbXk6tEkvAYlk01osHONyecE2gTodzsR4)
